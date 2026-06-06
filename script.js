@@ -1,11 +1,4 @@
-/**
- * CipherKey — Secure Password Generator
- * Author: Deepika
- * Version: 1.0.0
- *
- * Uses the Web Crypto API (crypto.getRandomValues) for
- * cryptographically secure pseudo-random number generation (CSPRNG).
- */
+
 
 "use strict";
 
